@@ -761,10 +761,10 @@ export default function Portfolio() {
               }}
             >
               <p style={{ fontSize: 15, lineHeight: 1.8, color: COLORS.text }}>
-                Final-year Software Engineering student at the University of
-                Westminster with hands-on industry experience in full-stack
+                Final year Software Engineering student at the University of
+                Westminster with hands on industry experience in full stack
                 development. My current research explores explainable AI for
-                real-time computer vision — making deep learning models not just
+                real time computer vision making deep learning models not just
                 accurate, but transparent and trustworthy.
               </p>
             </div>
