@@ -1004,13 +1004,15 @@ export default function Portfolio() {
             </p>
             <div style={{ display: "flex", gap: 16, justifyContent: "center", flexWrap: "wrap" }}>
               {[
-                { label: "Email", href: "mailto:your@email.com", icon: "✉" },
-                { label: "GitHub", href: "#", icon: "⌘" },
-                { label: "LinkedIn", href: "#", icon: "◉" },
+                { label: "Email", href: "mailto:rasalioshadi@gmail.com", icon: "✉" },
+                { label: "GitHub", href: "https://github.com/Rasali2001", icon: "⌘" },
+                { label: "LinkedIn", href: "https://www.linkedin.com/in/rasalioshadi", icon: "◉" },
               ].map((link) => (
                 <a
                   key={link.label}
                   href={link.href}
+                  target={link.href.startsWith("mailto:") ? undefined : "_blank"}
+                  rel="noreferrer"
                   style={{
                     display: "inline-flex",
                     alignItems: "center",
